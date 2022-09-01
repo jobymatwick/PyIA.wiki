@@ -14,15 +14,15 @@ config file.
 
 A table of the available configuration options is shown below.
 
-| Option Name            | Flag | Description                                                      | Default | Required |
-|------------------------|------|------------------------------------------------------------------|---------|----------|
-| `config`               | `-c` | Path to config file                                              | None    | False    |
-| `username`             | `-u` | PIA username                                                     | None    | **True** |
-| `password`             | `-p` | PIA password                                                     | None    | **True** |
-| `region`               | `-r` | Server region ID                                                 | None    | **True** |
-| `port_forward`         | `-P` | Enable port forwarding for the VPN connection                    | False   | False    |
-| `port_forward_command` | `-q` | Command to run if the forwarded port changes                     | None    | False    |
-| `log_level`            | `-L` | Application log level (critical, error, warning, info, or debug) | `info`  | False    |
+| Option Name            | Flag | Description                                                                                       | Default | Required |
+|------------------------|------|---------------------------------------------------------------------------------------------------|---------|----------|
+| `config`               | `-c` | Path to config file                                                                               | None    | False    |
+| `username`             | `-u` | PIA username                                                                                      | None    | **True** |
+| `password`             | `-p` | PIA password                                                                                      | None    | **True** |
+| `region`               | `-r` | Server region ID                                                                                  | None    | **True** |
+| `port_forward`         | `-P` | Enable port forwarding for the VPN connection                                                     | False   | False    |
+| `port_forward_command` | `-q` | Command to run if the forwarded port changes. `{{PORT}}` will be replaced with the forwarded port | None    | False    |
+| `log_level`            | `-L` | Application log level (critical, error, warning, info, or debug)                                  | `info`  | False    |
 
 ### Environment Variables
 Environment variable names are composed of the option name from above in all
