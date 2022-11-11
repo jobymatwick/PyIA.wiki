@@ -12,6 +12,11 @@ periodically, [systemd](#systemd) and [cron](#cron). Note that the instructions
 are for a Debian-based system, and while other distros will likely require
 similar steps, the specific commands may be different.
 
+**Basic System Requirement:**
+- Python 3.9+
+- Wireguard
+- `wg-quick`
+
 ## App Installation
 The first step is to install some system dependencies. The first command below
 install Python, Pip, Python venv, Git, and Wireguard. The second command first
